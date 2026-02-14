@@ -14,3 +14,16 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Inventory Management System – Frontend
+
+This project contains the frontend implementation for an Inventory Management System.
+
+Features:
+- Dashboard with inventory analytics
+- Product listing
+- Search and category filtering
+- Low stock indicators
+- Responsive UI
+
+Built using React + Vite.
